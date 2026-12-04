@@ -107,7 +107,7 @@ My event projects use Next.js, Express, MongoDB, or Google Apps Script. For visu
   <img src="./assets/activity-motion.webp" width="100%" alt="Animated replay of 258 contributions visible on SandyFauzi's GitHub calendar from 30 November 2025 to 4 December 2026.">
 </picture>
 
-The animation shows a snapshot of the contributions visible on my profile through **4 December 2026**. [Current contribution calendar](https://github.com/SandyFauzi#js-contribution-activity)
+The animation shows a snapshot of the contribution calendar visible on my public GitHub profile through **4 December 2026**.
 
 ## Contact
 
